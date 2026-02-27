@@ -5,6 +5,10 @@
 Sync your WSL terminal with the [Everforest Moss & Gold](https://github.com/Zhou-yukai/everforest-moss-gold) aesthetic. 
 
 This repository contains a curated set of configurations designed to create a high-aesthetic and low-fatigue development environment, specifically optimized for **Machine Learning** and **Deep Learning** workflows.
+![Terminal Preview](1.png)
+![Terminal Preview](2.png)
+![Terminal Preview](3.png)
+![Terminal Preview](4.png)
 
 ---
 

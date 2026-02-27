@@ -3,6 +3,10 @@
 让你的 WSL 终端与 [Everforest Moss & Gold](https://github.com/Zhou-yukai/everforest-moss-gold) 美学完美同步。
 
 这个仓库提供了一套经过精心打磨的配置文件，旨在打造一个**高颜值、低疲劳度**的开发环境，特别为 **机器学习（ML）** 和 **深度学习（DL）** 工作流进行优化。
+![Terminal Preview](1.png)
+![Terminal Preview](2.png)
+![Terminal Preview](3.png)
+![Terminal Preview](4.png)
 
 ---
 
