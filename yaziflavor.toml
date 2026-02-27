@@ -1,0 +1,226 @@
+# vim:fileencoding=utf-8:foldmethod=marker
+
+[flavor]
+name = "everforest-moss-gold"
+
+# 8 色终端友好配色：绿 + 金 为主，cyan 只作为「工具 / 信息」的小点缀。
+
+# : Manager {{{
+
+[mgr]
+# 当前工作目录：绿色主色
+cwd = { fg = "green" }
+
+# Find：关键字用金色，位置用绿色
+find_keyword  = { fg = "yellow" }
+find_position = { fg = "green", bg = "reset" }
+
+# Marker：复制/标记统一绿，剪切为红，选中为黄
+marker_copied   = { fg = "black", bg = "green" }
+marker_cut      = { fg = "black", bg = "red" }
+marker_marked   = { fg = "black", bg = "green" }
+marker_selected = { fg = "black", bg = "yellow" }
+
+# Count（气泡文字）：同上，形成绿/黄/红阶梯
+count_copied   = { fg = "black", bg = "green" }
+count_cut      = { fg = "black", bg = "red" }
+count_selected = { fg = "black", bg = "yellow" }
+
+# Border：统一使用绿色，形成整体框架色
+border_symbol = "│"
+border_style  = { fg = "green" }
+
+# : }}}
+
+
+# : Tabs {{{
+
+[tabs]
+# 当前标签：黑字绿底，凸显主色
+active   = { fg = "black", bg = "green" }
+# 非激活标签：绿字黑底，保持低调但仍呼应主色
+inactive = { fg = "green", bg = "black" }
+
+# : }}}
+
+
+# : Mode {{{
+
+[mode]
+# Normal 模式：和 tabs 保持一致
+normal_main = { fg = "black", bg = "green" }
+normal_alt  = { fg = "green", bg = "black" }
+
+# Select 模式：金色高亮
+select_main = { fg = "black", bg = "yellow" }
+select_alt  = { fg = "yellow", bg = "black" }
+
+# Unset / 危险模式：红色语义
+unset_main = { fg = "black", bg = "red" }
+unset_alt  = { fg = "red", bg = "black" }
+
+# : }}}
+
+
+# : Status bar {{{
+
+[status]
+# Permissions
+perm_sep   = { fg = "white" }
+# 这里保留一点 cyan，当成「信息色」，和下方档案类 cyan 对应
+perm_type  = { fg = "cyan" }
+perm_read  = { fg = "yellow" }
+perm_write = { fg = "red" }
+perm_exec  = { fg = "green" }
+
+# Progress：正常为绿，错误为红
+progress_label  = { fg = "yellow" }
+progress_normal = { fg = "green", bg = "black" }
+progress_error  = { fg = "black", bg = "red" }
+
+# : }}}
+
+
+# : Pick / Input / Completion / Tasks / Spotter 统一绿金 {{{
+
+[pick]
+border   = { fg = "green" }
+active   = { fg = "yellow" }
+inactive = {}
+
+[input]
+border   = { fg = "green" }
+title    = { fg = "green" }
+value    = {}
+selected = { fg = "black", bg = "yellow" }
+
+[cmp]
+border = { fg = "green" }
+
+[tasks]
+border  = { fg = "green" }
+title   = { fg = "green" }
+hovered = { fg = "yellow" }
+
+# Spotter：表头绿，单元格金 + 黑底
+[spot]
+border   = { fg = "green" }
+title    = { fg = "green" }
+tbl_col  = { fg = "green" }
+tbl_cell = { fg = "yellow", bg = "black" }
+
+# : }}}
+
+
+# : Which {{{
+
+[which]
+mask            = { bg = "black" }
+cand            = { fg = "green" }
+rest            = { fg = "white" }
+# 描述用金色，呼应主题
+desc            = { fg = "yellow" }
+separator       = "  "
+separator_style = { fg = "green" }
+
+# : }}}
+
+
+# : Help {{{
+
+[help]
+on      = { fg = "green" }
+run     = { fg = "yellow" }
+hovered = { reversed = true }
+footer  = { fg = "black", bg = "yellow" }
+
+# : }}}
+
+
+# : Notification {{{
+
+[notify]
+title_info  = { fg = "green" }
+title_warn  = { fg = "yellow" }
+title_error = { fg = "red" }
+
+# : }}}
+
+
+# : File-specific styles {{{
+
+[filetype]
+rules = [
+  # Image：绿
+  { mime = "image/*", fg = "green" },
+  # Media：金
+  { mime = "{audio,video}/*", fg = "yellow" },
+  # Archive：金（“宝箱”感觉）
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "yellow" },
+  # Document：绿
+  { mime = "application/{pdf,doc,rtf}", fg = "green" },
+  # Virtual file system：中性白
+  { mime = "vfs/{absent,stale}", fg = "white" },
+  # Fallback：普通文件金，目录在 icon.conds 里单独处理
+  { url = "*", fg = "yellow" },
+  { url = "*/", fg = "green" },
+]
+
+# : }}}
+
+
+# : Icons {{{
+
+[icon]
+# 目录图标：
+# - 日常个人/内容目录：绿
+# - 工具/系统类目录：cyan（点缀）
+dirs = [
+  { name = ".config", text = "", fg = "green" },
+
+  # 工具 / 版本控制相关：用 cyan 作为冷色点缀
+  { name = ".git",    text = "", fg = "cyan" },
+  { name = ".github", text = "", fg = "cyan" },
+  { name = ".npm",    text = "", fg = "cyan" },
+
+  # 用户目录：全部绿，形成「森林区」
+  { name = "Desktop",     text = "", fg = "green" },
+  { name = "Development", text = "", fg = "green" },
+  { name = "Documents",   text = "", fg = "green" },
+  { name = "Downloads",   text = "", fg = "green" },
+  { name = "Library",     text = "", fg = "green" },
+  { name = "Movies",      text = "", fg = "green" },
+  { name = "Music",       text = "", fg = "green" },
+  { name = "Pictures",    text = "", fg = "green" },
+  { name = "Public",      text = "", fg = "green" },
+  { name = "Videos",      text = "", fg = "green" }
+]
+
+# 扩展名：职业感「绿金 + 一点 cyan」
+exts = [
+  # Python 源码：工具感 cyan（冷静、理性）
+  { name = "py",    text = "", fg = "cyan" },
+  # Jupyter 笔记本：金色（成果、展示）
+  { name = "ipynb", text = "", fg = "yellow" }
+]
+
+conds = [
+  # 特殊文件：保持语义红/黄/白
+  { if = "orphan", text = "", fg = "yellow" },
+  { if = "link",   text = "", fg = "white" },
+  { if = "block",  text = "", fg = "red" },
+  { if = "char",   text = "", fg = "red" },
+  { if = "fifo",   text = "", fg = "red" },
+  { if = "sock",   text = "", fg = "red" },
+  { if = "sticky", text = "", fg = "red" },
+  { if = "dummy",  text = "", fg = "red" },
+
+  # 普通目录：绿（和上面的特殊工具目录形成对比）
+  { if = "dir",  text = "", fg = "green" },
+  # 可执行文件：用 cyan，强调“工具性”
+  { if = "exec", text = "", fg = "cyan" },
+  # 普通文件：金色
+  { if = "!dir", text = "", fg = "yellow" },
+]
+
+# : }}}

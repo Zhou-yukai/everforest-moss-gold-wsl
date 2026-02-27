@@ -1,0 +1,27 @@
+    {"schemes": 
+    [
+        {
+            "background": "#1A1B26",
+            "black": "#1A1B26",
+            "blue": "#483D8B",
+            "brightBlack": "#5B6770",
+            "brightBlue": "#7B68EE",
+            "brightCyan": "#5F9EA0",
+            "brightGreen": "#A3BE8C",
+            "brightPurple": "#B08A95",
+            "brightRed": "#B23A48",
+            "brightWhite": "#95B47B",
+            "brightYellow": "#D2B48C",
+            "cursorColor": "#5F9EA0",
+            "cyan": "#2A6F97",
+            "foreground": "#95B47B",
+            "green": "#95B47B",
+            "name": "MCM-Forest-Academic",
+            "purple": "#B08A95",
+            "red": "#B23A48",
+            "selectionBackground": "#2A6F97",
+            "white": "#5B6770",
+            "yellow": "#D2B48C"
+        }
+    ]
+}

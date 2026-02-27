@@ -1,0 +1,33 @@
+gui:
+  theme:
+    # Background / default text
+    defaultFgColor:
+      - "green"
+    defaultBgColor:
+      - "default"   # 如果你想要终端背景透明，这里建议改成 "default"
+
+    # Border lines / panels
+    borderColor:
+      - "white"
+    activeBorderColor:
+      - "green"
+    inactiveBorderColor:
+      - "white"
+
+    # Selected line (lists/panels)
+    selectedLineBgColor:
+      - "black"   # 映射自你的底色，如果觉得选中不明显，可尝试改成 "blue" 或 "reverse"
+    selectedRangeBgColor:
+      - "black"
+
+    # Options / buttons / emphasis
+    optionsTextColor:
+      - "cyan"
+    selectedLineFgColor:
+      - "yellow"
+
+    # Git states
+    unstagedChangesColor:
+      - "red"
+    stagingChangesColor:
+      - "yellow"

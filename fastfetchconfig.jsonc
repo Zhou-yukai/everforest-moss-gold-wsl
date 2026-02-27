@@ -1,0 +1,68 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "color": {
+      "1": "cyan", // 将 Ubuntu Logo 改为学术青
+      "2": "green" // 辅助色改为森林绿
+    },
+    "padding": {
+      "top": 1
+    }
+  },
+  "display": {
+    "separator": " ❯ ", // 使用和你 Zsh 提示符一致的箭头
+    "color": {
+      "keys": "cyan",    // 所有项目名称使用学术青 #5F9EA0
+      "title": "green"   // 用户名@主机名使用森林绿 #95B47B
+    },
+    "percent": {
+      "type": 2 // 使用进度条模式，看起来更硬核
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    {
+      "type": "os",
+      "key": "OS   "
+    },
+    {
+      "type": "host",
+      "key": "Host "
+    },
+    {
+      "type": "kernel",
+      "key": "Krn  "
+    },
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "terminal",
+    "cpu",
+    {
+      "type": "gpu",
+      "key": "GPU  "
+    },
+    {
+      "type": "memory",
+      "key": "Mem  "
+    },
+    {
+      "type": "disk",
+      "key": "Disk ",
+      "folders": "/"
+    },
+    {
+      "type": "battery",
+      "key": "Bat  "
+    },
+    "localip",
+    "locale",
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle" // 将底部的颜色块改为圆形，更精致
+    }
+  ]
+}
